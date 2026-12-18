@@ -1,0 +1,6 @@
+# Archivos compilados
+build/
+*.o
+
+# Configuración local de VS Code
+.vscode/
