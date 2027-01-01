@@ -1,0 +1,23 @@
+En la rama master
+Tu rama está actualizada con 'origin/master'.
+
+Cambios a ser confirmados:
+  (usa "git restore --staged <archivo>..." para sacar del área de stage)
+	nuevos archivos: executor.c
+	nuevos archivos: parser.c
+	nuevos archivos: threads.c
+	nuevos archivos: util.c
+
+Archivos sin seguimiento:
+  (usa "git add <archivo>..." para incluirlo a lo que será confirmado)
+	builtins.c
+	builtins.h
+	executor.h
+	jobs.c
+	jobs.h
+	parser.h
+	sched.c
+	sched.h
+	threads.h
+	util.h
+

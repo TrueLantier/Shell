@@ -1,0 +1,20 @@
+total 36
+drwxrwxr-x 3 angel angel  4096 ene  1 10:16 .
+drwxrwxr-x 7 angel angel  4096 ene  1 11:14 ..
+-rw-rw-r-- 1 angel angel     0 ene  1 10:14 builtins.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:14 builtins.h
+-rw-rw-r-- 1 angel angel     0 dic 15 15:02 executor.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:14 executor.h
+drwxrwxr-x 9 angel angel  4096 ene  1 11:13 .git
+-rw-rw-r-- 1 angel angel     0 ene  1 10:15 jobs.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:15 jobs.h
+-rwxrwxr-x 1 angel angel 17096 dic 15 13:56 main
+-rw-rw-r-- 1 angel angel   100 dic 15 13:55 main.c
+-rw-rw-r-- 1 angel angel     0 dic 15 15:01 parser.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:13 parser.h
+-rw-rw-r-- 1 angel angel     0 ene  1 10:16 sched.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:16 sched.h
+-rw-rw-r-- 1 angel angel     0 dic 15 15:02 threads.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:15 threads.h
+-rw-rw-r-- 1 angel angel     0 dic 15 15:02 util.c
+-rw-rw-r-- 1 angel angel     0 ene  1 10:15 util.h
