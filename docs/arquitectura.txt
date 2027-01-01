@@ -1,0 +1,15 @@
+angel-shell/
+├── src/
+│   ├── main.c        # bucle REPL: prompt -> leer -> parsear -> despachar
+│   ├── parser.c/.h   # línea -> estructura Command (argv, background)
+│   ├── executor.c/.h # fork/exec/wait, despacho builtin vs externo
+│   ├── builtins.c/.h # cd, pwd, exit, help, kill (tabla de comandos)
+│   ├── jobs.c/.h     # tabla de trabajos, reaping, señales (SIGCHLD, SIGINT)
+│   ├── fs_cmds.c/.h  # ls, mkdir, rm, cat, stat
+│   ├── threads.c/.h  # pcount / psum
+│   ├── sched.c/.h    # parseo del archivo + fcfs + rr
+│   └── util.c/.h     # errores, helpers de strings
+├── tests/            # procesos.txt, scripts de prueba
+├── docs/
+├── Makefile
+└── README.md
