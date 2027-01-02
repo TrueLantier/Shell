@@ -1,4 +1,5 @@
 # Archivos compilados
+readmes/
 build/
 *.o
 
